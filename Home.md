@@ -5,3 +5,4 @@ Jamblebee is a video collaboration project to play one or more video's while rec
 
 ## Product Information:
 ### Spec
+### [User Stories](https://github.com/peterbee/JambleBee/wiki/User-Stories)
