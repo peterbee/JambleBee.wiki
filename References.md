@@ -2,7 +2,7 @@
 
 ## Mobile
 
-* "Android Video Streaming tutorial":http://www.androidbegin.com/tutorial/android-video-streaming-videoview-tutorial/
+* [Android Video Streaming tutorial](http://www.androidbegin.com/tutorial/android-video-streaming-videoview-tutorial/)
 
 ## Server
 
