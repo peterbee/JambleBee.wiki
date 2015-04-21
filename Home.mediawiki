@@ -1,0 +1,10 @@
+Welcome to the JambleBee wiki!
+
+Short Description:
+Jamblebee is a video collaboration project to play one or more video's while recording.
+
+h1. Spec
+
+h2. [[Server/Client Interface]]
+
+h2. "Working Requirement Specification":https://docs.google.com/document/d/1D79RFhjWOlZOzNzGThOfsLWLRtnfb4k8M2HbtUUgrvQ/edit
